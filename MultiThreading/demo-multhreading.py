@@ -47,10 +47,11 @@ you dont need to Create it manually :
 
 import threading 
 def name ():
-    print("Current thread:" ,threading.current_thread().name)
+    print("main Thread" , threading.current_thread().name)
+    print("Current thread:" ,threading.current_thread().is_alive())
 t1 =threading.Thread(target = name, name = "Student is bring Threaded")
 
-t1.start()
-t1.join()
-print("main Thread" , threading.current_thread().name)
+# t1.start()
+# t1.join()
 
+# print("main Thread" , threading.current_thread().is_alive())
