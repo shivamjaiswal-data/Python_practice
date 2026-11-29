@@ -39,12 +39,13 @@ class singlylinked :
         
 
         else:
-            temp = self.head 
+            temp = self.head
             temp2 = self.head.next.next 
             while temp2 is not None and temp2.next :
                 temp = temp.next 
                 temp2 = temp2.next.next
             temp.next = temp.next.next
+            print(temp.next.data)
             return
     def consecutive_sum(self): # THIS FOR ADDING A VALUES IN CONSECUTIVE ORDER 
         self.total_sum = 0 
@@ -136,7 +137,7 @@ obj.append(8)
 # obj.insert(14,4)
 # obj.delete(3)
 # obj.display()
-# obj.deletefromiddle()
+obj.deletefromiddle()
 
 # obj.consecutive_sum()
 # obj.total_sum()
@@ -145,7 +146,7 @@ obj.append(8)
 # obj.display()
 # obj.mine_rev_linked()
 
-obj.createlist([10,20,30,45,56])
+# obj.createlist([10,20,30,45,56])
 obj.display()
 
 

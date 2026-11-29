@@ -14,3 +14,4 @@ x  =  range (100000)
 import sys
 print(sys.getsizeof(x))
 
+ 
