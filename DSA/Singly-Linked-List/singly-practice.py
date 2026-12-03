@@ -59,6 +59,13 @@ class Singly:
         self.head = prev
 
 
+    def con_sum(self):
+        current = self.head
+        while current and current.next:
+            # print(current.data + current.next.data)
+            
+            current = current.next
+        
 
 
 
@@ -90,7 +97,7 @@ obj.count()
 # obj.delfrommiddle()
 obj.rev()
 obj.print()
-
+obj.con_sum()
 
 
 

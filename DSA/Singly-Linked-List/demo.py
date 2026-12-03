@@ -50,14 +50,13 @@ class singlylinked :
     def consecutive_sum(self): # THIS FOR ADDING A VALUES IN CONSECUTIVE ORDER 
         self.total_sum = 0 
         temp = self.head
-        while temp is not None and temp.next is not None:
+        while temp  and temp.next :
             self.total_sum = self.total_sum + temp.data 
             temp = temp.next.next
         if temp is not  None :
           self.total_sum = self.total_sum + temp.data 
           print("total sum is equal to ",self.total_sum)
         print("total sum is equal to ",self.total_sum)
-
 
     def total_sum(self): # THIS METHOD WILL ALSO CALCULATE SUM BUT IT WILL CALCULATE OF TOTAL SUM OF LINKED LIST 
         temp = self.head

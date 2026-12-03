@@ -26,7 +26,10 @@ class DoublyLinkedList:
         temp = self.head 
         while temp:
             print(temp.data, end =" --> " )
-
+            if temp.prev :
+             print("temp.prev.data")
+            else:
+                print(None)
             temp = temp.Next
         print(temp)
 obj = DoublyLinkedList()
