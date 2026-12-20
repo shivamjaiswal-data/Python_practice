@@ -1,0 +1,7 @@
+db.employee.updateOne({Ename:'Sanjay'},{$push:{Hobbies:'Basketball'}})
+db.employee.updateOne({Ename:'Vikas'},{$push:{Hobbies:'Gaming'}})
+ompany> db.employee.updateMany({name: {$in:['Vikas','Neha','Pooja']}},{$push:{Hobbies:{$each:["Basketball","Photography"]}}})
+db.employee.updateMany({name: {$in:['Vikas','Neha','Pooja']}},{$push:{Hobbies:{$each:["Gaming","Photography"]}}})
+db.employee.deleteMany()
+db.drop.Department.drop()
+db.drop.Database()
