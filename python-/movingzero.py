@@ -9,3 +9,4 @@ zero = arr.count(0)
 for i in range(zero):
     temp.append(0)
 print("Array after moving zeros:", temp)
+
